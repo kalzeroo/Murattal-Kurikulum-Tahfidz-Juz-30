@@ -951,6 +951,7 @@
           <div class="qari-info">PPQ Daarul Anwar &bull; Qari: Ust. Syaiful Anwar (Pengasuh PPQ Daarul Anwar)</div>
         </div>
       </div>
+    </div>
   </header>
 
   <!-- MAIN WORKSPACE -->
@@ -1849,14 +1850,6 @@
     // =========================================================================
     // 11. MODAL & UJI FILE MP3 LOKAL
     // =========================================================================
-    document.getElementById("openGithubGuideBtn").addEventListener("click", () => {
-      document.getElementById("githubModal").classList.add("open");
-    });
-
-    document.getElementById("openLocalModalBtn").addEventListener("click", () => {
-      targetSurahSelect.value = currentSurahNum;
-      document.getElementById("localModal").classList.add("open");
-    });
 
     document.querySelectorAll("[data-close]").forEach(btn => {
       btn.addEventListener("click", () => {
